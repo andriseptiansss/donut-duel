@@ -4,13 +4,15 @@
 [![rank](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/andriseptiansss/donut-duel/rank.svg)](https://make.fun/bounty/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
 [![reward](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/andriseptiansss/donut-duel/reward.svg)](https://make.fun/bounty/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
 
-Donut Duel — A chocolate donut recipe with exact amounts, times, temperatures, and a torched caramel glaze.
+Donut Duel — brown butter donuts with a vanilla glaze, exact amounts, times and temperatures a beginner can follow.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
+
+It writes the recipe to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ---
 
